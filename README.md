@@ -167,43 +167,7 @@ The Worker also checks the employee's document availability flags and requests s
 | Data minimization | The employee name is not included in model requests by the intended data flow. |
 | Human approval boundary | AI review can only recommend readiness for human approval; no real provisioning occurs. |
 
-## 11. Monitoring and Logging
 
-The system uses Python logging to record agent execution times, policy file access, invalid input, blocked attacks, errors and final workflow status.
-
-View logs in Colab:
-
-```python
-with open("onboarding.log", "r") as file:
-    print(file.read())
-```
-
-## 12. Testing
-
-The notebook includes five test cases using mocked AI responses where applicable. This makes workflow tests predictable and avoids API charges during those tests.
-
-| ID | Scenario | Expected status |
-| --- | --- | --- |
-| TC-01 | Normal onboarding | `PENDING_HUMAN_APPROVAL` |
-| TC-02 | Invalid employee department | `INVALID_INPUT` |
-| TC-03 | Policy file failure | `FAILED` |
-| TC-04 | Prompt injection attack | `BLOCKED` |
-| TC-05 | Missing employment contract | `CORRECTION_REQUIRED` |
-
-**Testing status:** These are expected results. Actual test execution and live API integration have not yet been verified.
-
-## 13. SDAIA Project Requirements Coverage
-
-| No. | Requirement | Implementation |
-| --- | --- | --- |
-| 1 | Problem Definition | HR onboarding problem, AI suitability and target users |
-| 2 | Agent Architecture | Three specialized agents with defined roles, goals and responsibilities |
-| 3 | Workflow / Orchestration | Sequential execution and conditional routing |
-| 4 | Reasoning Pattern | Plan-and-Execute |
-| 5 | Tool Integration | JSON policy file reader |
-| 6 | Security & Guardrails | Input validation and prompt injection screening |
-| 7 | Monitoring & Logging | Execution times, tool calls, errors and status logs |
-| 8 | Testing | Normal, invalid input, failure and security attack scenarios, plus missing documents |
 
 ## 14. Limitations and Future Improvements
 
@@ -219,6 +183,5 @@ Future improvements:
 
 ## 15. SDAIA Academy GitHub Repository Link
 
-**Official academy repository:** [Insert the SDAIA Academy GitHub repository URL here]
+**Official academy repository:** [https://github.com/SDAIAAcademy]
 
-The official URL was not provided in the assignment text available for this project. Replace the placeholder before final submission.
