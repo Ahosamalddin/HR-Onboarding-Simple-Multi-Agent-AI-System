@@ -84,17 +84,11 @@ The notebook generates `hr_policy.json` and `onboarding.log` at runtime. No data
 
 ## 7. Installation and Setup
 
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Upload the project notebook (`HR_Onboarding_AI.ipynb`) after saving the six implementation cells into it.
 3. Install the required library in the first notebook cell:
 
    ```python
    !pip install -q openai
    ```
-
-4. Obtain an OpenAI API key from the [OpenAI API platform](https://platform.openai.com/api-keys).
-5. In Colab, open **Secrets** (key icon), add a secret named `OPENAI_API_KEY`, and enable notebook access.
-6. Run the setup cell to initialize the API client:
 
    ```python
    from openai import OpenAI
@@ -102,8 +96,6 @@ The notebook generates `hr_policy.json` and `onboarding.log` at runtime. No data
 
    client = OpenAI(api_key=userdata.get("OPENAI_API_KEY"))
    ```
-
-Do not commit API keys, real employee records or sensitive logs to GitHub. API usage may incur charges.
 
 ## 8. How to Run the Project
 
