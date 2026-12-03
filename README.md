@@ -169,7 +169,7 @@ The Worker also checks the employee's document availability flags and requests s
 
 
 
-## 14. Limitations and Future Improvements
+## 11. Limitations and Future Improvements
 
 This is an educational prototype. Document checks use availability flags rather than authenticating actual documents. Prompt injection screening is basic and does not guarantee protection against all attacks. Human approval is represented by a pending status, not an implemented approval system.
 
@@ -181,7 +181,7 @@ Future improvements:
 - Introduce a user interface and onboarding monitoring dashboard.
 - Execute live integration tests and validate security controls.
 
-## 15. SDAIA Academy GitHub Repository Link
+## 12. SDAIA Academy GitHub Repository Link
 
 **Official academy repository:** [https://github.com/SDAIAAcademy]
 
